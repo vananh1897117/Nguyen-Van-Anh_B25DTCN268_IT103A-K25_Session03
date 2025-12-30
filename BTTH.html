@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Đăng ký sinh viên mới</h2>
+    <form></form>
+    <div>
+      <label for="fullname">Họ và tên</label>
+      <input id="fullname" type="text" value="Nguyễn Văn An" />
+    </div>
+    <br />
+    <div>
+      <label for="dateOfBirth">Ngày sinh đầy đủ</label>
+      <input id="dateOfBirth" type="date" value="2005-03-15" />
+    </div>
+    <br />
+    <div>
+      <label for="enrollmonth">Tháng và năm nhập học</label>
+      <input id="enrollmonth" type="month" value="2023-09" />
+    </div>
+    <br />
+    <div>
+      <label for="studytime">Thời gian học</label>
+      <input id="studytime" type="time" value="08:00" />
+    </div>
+    <br />
+    <div>
+      <label for="gender">Giới tính</label>
+      <input id="gender" type="radio" /> Nam
+      <input id="gender" type="radio" /> Nữ
+      <input checked id="gender" type="radio" /> Khác
+    </div>
+    <br />
+    <div>
+      <label for="email">Email sinh viên</label>
+      <input type="email" value="sinhvien@university.edu.vn" />
+    </div>
+    <br />
+    <div>
+      <label for="password">Mật khẩu</label>
+      <input type="password" value="12345678911" />
+    </div>
+    <br />
+    <div>
+      <label for="introduction">Mục tiêu học tập</label>
+      <textarea name="introduction" id="introduction" cols="47" rows="8">
+Muốn trở thành lập trình viên giỏi và đóng góp cho xã hội
+      </textarea>
+    </div>
+    <br />
+    <div>
+      <label for="">Cơ sở</label>
+      <select>
+        <option value="">Hà Nội</option>
+        <option value="">Hồ Chí Minh</option>
+        <option value="">Đà Nẵng</option>
+      </select>
+    </div>
+    <br />
+    <div>
+      <label for="avatar">Ảnh thẻ sinh viên</label>
+      <input type="file" id="avatar" />
+    </div>
+    <br />
+    <div>
+      <label for="subjects">Môn học yêu thích</label>
+      <input checked type="checkbox" />Toán học
+      <input checked type="checkbox" />Lập trình <input type="checkbox" />Tiếng
+      Anh <input type="checkbox" />Vật lý
+    </div>
+    <br />
+    <div>
+      <label for="">Tiến độ học tập</label>
+      <input type="range" value="65" />
+    </div>
+    <br />
+    <div>
+      <label for="number">Năm học thứ</label>
+      <input type="number" value="2" min="1" max="5" />
+    </div>
+    <br />
+    <div>
+      <label for="search">Tìm kiếm khoá học</label>
+      <input type="search" value="Khoa học máy tính" />
+    </div>
+    <br />
+    <div>
+      <label for="color">Màu sắc yêu thích</label>
+      <input type="color" />
+    </div>
+    <br />
+    <div>
+      <input type="button" value="Huỷ" />
+      <input type="button" value="Làm mới" />
+      <input type="button" value="Gửi" />
+    </div>
+  </body>
+</html>
